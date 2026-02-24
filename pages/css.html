@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<header class="container_header">
+    <img src="/assets/img/css3-original.png" class="logo_css">
+    <nav id="links-temi">
+        <ul>
+            <li><a href="/index.html">Principale</a></li>
+            <li><a href="/pages/html.html">HTML</a></li>
+            <li><a href="/pages/css.html" class="attiva">CSS</a></li>
+            <li><a href="/pages/javascript.html">JavaScript</a></li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+    <main>
+        <section id="spiegazione-css" class="main_css">
+            <h1><span class="span-css">CSS</span> – Lo stile della pagina</h1>
+            <p>Se sei giovane, probabilmente vai in palestra o ci hai pensato, per avere un corpo in forma o un aspetto
+                estetico piacevole. 😄
+                CSS è come la palestra delle pagine web: ci permette di togliere il look vecchio e spento degli HTML
+                senza stile e di trasformarlo in qualcosa di visivamente più attraente, interattivo per l’utente, o
+                anche più professionale e ordinato.</p>
+            <div class="lista-esempi-css">
+                <h3>Ecco alcuni esempi di cosa si può fare con il CSS:</h3>
+                <ul>
+                    <li>
+                        <h4>Cambiare i colori del testo e dello sfondo</h4>
+                    </li>
+                    <li>
+                        <p>Scegliere font diversi per rendere i titoli e i paragrafi più belli</p>
+                    </li>
+                    <li>
+                        <p>Aggiungere spazi tra i contenuti per non farli sembrare tutti appiccicati</p>
+                    </li>
+                    <li>
+                        <p>Organizzare gli elementi della pagina in modo ordinato</p>
+                    </li>
+                    <li>
+                        <p>Aggiungere effetti divertenti come al passaggio del mouse o piccole animazioni</p>
+                    </li>
+                    <li>
+                        <p>Rendere la pagina più gradevole da leggere e da guardare</p>
+                    </li>
+                </ul>
+            </div>
+
+        </section>
+        <section id="css-demo" class="css-demo">
+            <h2>Dimostrazione pratica</h2>
+
+            <div id="html-crudo">
+                <h1>My DEV Journey</h1>
+                <p>Questa è la mia pagina HTML senza CSS.</p>
+            </div>
+
+
+            <button id="apply-css">Applica il CSS</button>
+
+            <script>
+                const button = document.getElementById('apply-css');
+
+                button.addEventListener('click', () => {
+                    const style = document.createElement('style');
+                    style.textContent = `
+        #html-crudo {
+          background-color: #f5f5f5;
+          padding: 20px;
+          font-family: Arial, sans-serif;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-itens: center;
+          gap: 20px;
+          
+
+        }
+        
+        #html-crudo h1 {
+          color: #333333;
+        }
+
+        #html-crudo p {
+          color: #555555;
+          line-height: 1.6;
+        }
+      `;
+                    document.head.appendChild(style);
+                    button.textContent = "CSS applicato!";
+                    button.disabled = !button.disabled;
+                });
+            </script>
+        </section>
+        <div class="paragrafo-finale-css">
+            <p>Con il CSS, anche il più semplice HTML diventa una pagina vivace e piacevole da leggere.</p>
+        </div>
+
+    </main>
+    <footer class="footer">
+        <p>© 2026 My DEV Journey — creato con anima e codice</p>
+        <p>Contatti: <a href="buratokenedy@gmail.com">buratokenedy@gmail.com</a></p>
+        <p>© 2026 Kenedy Burato</p>
+    </footer>
+
+</body>
+
+</html>

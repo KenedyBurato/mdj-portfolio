@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <header class="container_header">
+    <img src="/assets/img/logohtml.png" class="logo_html">
+    <nav id="links-temi">
+      <ul>
+        <li><a href="/index.html">Principale</a></li>
+        <li><a href="/pages/html.html" class="attiva">HTML</a></li>
+        <li><a href="/pages/css.html">CSS</a></li>
+        <li><a href="/pages/javascript.html">JavaScript</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="main_html">
+    <h1><span class="span-html">HTML</span> – Lo scheletro di tutte le pagine</h1>
+    <section id="spiegazione-container">
+      <p>Allora, il titolo parla da sé: HTML, o <abbr class="sigla-html" title="HTML">HyperText Markup
+          Language</abbr>, tradotto come Linguaggio di markup ipertestuale, è lo scheletro di una pagina web,
+        il
+        contenuto che sarà visto dalle persone. Senza HTML non esiste una pagina web, proprio come noi senza le
+        ossa. Con HTML possiamo comunicare con il lettore.</p>
+      <div id="spiegazione-esempio-container"></div>
+      <p>Come tutto quello che facciamo nella vita, anche un documento HTML deve essere ben pensato e organizzato,
+        con
+        una struttura chiara e coerente.</p>
+      <p>Come struttura di base di un file HTML, si può partire sempre da uno schema iniziale standard. Questa è
+        la
+        base di ogni pagina web.
+        Da qui, man mano che nascono nuove idee o seguendo le indicazioni del cliente o del designer, la
+        struttura
+        viene modificata e ampliata.</p>
+
+      <h3>Esempio:</h3>
+      <pre>
+  <code class="language-html">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="it"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Esempio pagina HTML&lt;/title&gt;
+  &lt;/head&gt;
+
+  &lt;body&gt;
+
+    &lt;header&gt;
+      &lt;h1&gt;My DEV Journey&lt;/h1&gt;
+      &lt;nav&gt;
+        &lt;a href="#html"&gt;HTML&lt;/a&gt;
+        &lt;a href="#css"&gt;CSS&lt;/a&gt;
+        &lt;a href="#javascript"&gt;JavaScript&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+
+      &lt;section id="html"&gt;
+        &lt;h2&gt;Sezione HTML&lt;/h2&gt;
+        &lt;p&gt;Contenuto dedicato a HTML.&lt;/p&gt;
+      &lt;/section&gt;
+
+      &lt;section id="css"&gt;
+        &lt;h2&gt;Sezione CSS&lt;/h2&gt;
+        &lt;p&gt;Contenuto dedicato a CSS.&lt;/p&gt;
+      &lt;/section&gt;
+
+      &lt;section id="javascript"&gt;
+        &lt;h2&gt;Sezione JavaScript&lt;/h2&gt;
+        &lt;p&gt;Contenuto dedicato a JavaScript.&lt;/p&gt;
+      &lt;/section&gt;
+
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+      &lt;p&gt;© 2026 Kenedy&lt;/p&gt;
+    &lt;/footer&gt;
+
+  &lt;/body&gt;
+&lt;/html&gt;
+  </code>
+</pre>
+
+
+      </div>
+    </section>
+
+    <section id="lista-esempi">
+      <h3>Spiegazione dei tag:</h3>
+      <ul>
+        <li>Header - Parte iniziale della pagina.
+          Contiene il titolo, il logo o il menu di navigazione.</li>
+        <li>Main - Contenuto principale della pagina.
+          Include tutto ciò che è più importante per l’utente.</li>
+        <li>Section - Divide la pagina in parti logiche.
+          Ogni sezione rappresenta un argomento diverso.</li>
+        <li>Footer - Parte finale della pagina.
+          Contiene informazioni come contatti o copyright.</li>
+
+      </ul>
+    </section>
+
+    <div id="conclusione">
+      <p>
+        In sintesi, HTML è la base di ogni sito web. Con una buona struttura e l’uso corretto dei tag, è possibile
+        creare pagine organizzate, leggibili e pronte per essere migliorate con CSS e JavaScript.
+      </p>
+    </div>
+
+
+
+  </main>
+  <footer class="footer">
+    <p>© 2026 My DEV Journey — creato con anima e codice</p>
+    <p>Contatti: <a href="buratokenedy@gmail.com">buratokenedy@gmail.com</a></p>
+    <p>© 2026 Kenedy Burato</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+
+
+</body>
+
+</html>

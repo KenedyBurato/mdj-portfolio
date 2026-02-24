@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header class="container_header">
+        <img src="/assets/img/javascript.svg" class="logo_js">
+        <nav id="links-temi">
+            <ul>
+                <li><a href="/index.html">Principale</a></li>
+                <li><a href="/pages/html.html">HTML</a></li>
+                <li><a href="/pages/css.html">CSS</a></li>
+                <li><a href="/pages/javascript.html" class="attiva">JavaScript</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main_js">
+        <section id="introduzione-js">
+            <h1><span class="span-js">JavaScript</span> – Il cervello di tutta l’operazione</h1>
+
+            <p>Oltre all’aspetto visivo, una pagina web non è nulla senza una buona “testa”. 😄
+                Avere solo una bella grafica senza funzionalità non serve a molto. Ed è qui che entra in gioco
+                JavaScript:
+                come dice il titolo, è il cervello della nostra pagina.
+
+                Avvicinandoci alla logica di programmazione, con JavaScript non pensiamo più solo a scrivere testi o
+                rendere
+                la pagina bella, ma a renderla utile, interattiva e capace di comunicare con l’utente. Grazie a questo
+                linguaggio, tutto questo diventa possibile.</p>
+        </section>
+        <section id="spiegazione-js">
+            <p>Prima di tutto, per capire davvero come funziona JavaScript, dobbiamo conoscere il DOM.
+                Il DOM (Document Object Model) è, in parole semplici, una sorta di “albero genealogico” del nostro
+                codice HTML.
+
+                Attraverso il DOM, JavaScript può leggere, selezionare e modificare gli elementi della pagina per
+                eseguire le azioni che vogliamo. Più avanti spiegherò meglio come funziona nella pratica.</p>
+            <div class="esempi-js">
+                <p><em>Esempio visivo della struttura ad albero del DOM.</em></p>
+
+                <img src="/assets/img/albero-dom.png" alt="esempio di DOM" class="img-js">
+
+
+                <p>L’immagine sopra spiega in modo semplice cosa sia il DOM. Con JavaScript, infatti, recuperiamo gli
+                    elementi presenti nel DOM e possiamo modificarli come vogliamo, oppure aggiungerne di nuovi.
+
+                    In poche parole, manipoliamo il nostro codice attraverso il DOM.</p>
+                <p>Subito sotto possiamo vedere un esempio semplice di come JavaScript manipola il nostro codice HTML
+                    attraverso il DOM:</p>
+                <pre>
+                <code class="language-javascript">
+                &lt;button id="myButton"&gt;Clicca qui&lt;/button&gt;
+
+                &lt;script&gt;
+                    const button = document.getElementById("myButton");
+
+                button.addEventListener("click", () =&gt; {
+                    button.textContent = "Hai cliccato il bottone!";
+                });
+                &lt;/script&gt;
+                </code>
+                </pre>
+            </div>
+        </section>
+        <div class="conclusione-js">
+            <p>In pratica, quello che succede in questo codice è questo: prima recuperiamo un contenuto già creato
+                nell’HTML, cioè il bottone mostrato nell’esempio.
+
+                Subito dopo aggiungiamo un evento di “click”, che possiamo immaginare come un piccolo “pettegolo”.
+                😄
+                Sai quella persona che, appena succede qualcosa, corre subito a raccontarlo a qualcuno?
+
+                Ecco, l’evento funziona proprio così: quando il bottone viene cliccato, lui avvisa JavaScript.
+
+                Infine, definiamo cosa deve succedere dopo il click, cioè cambiare il testo del bottone in “Hai
+                cliccato il bottone!”.
+
+                In breve: prendiamo l’elemento HTML, aggiungiamo il “pettegolo” (l’evento) e poi diciamo a
+                JavaScript cosa fare quando il bottone viene cliccato.</p>
+
+            <p>E così è che una pagina web inizia davvero a comunicare con l’utente. Ovviamente, gli esempi sopra sono
+                solo una piccola parte di tutto quello che si può fare con JavaScript.
+
+                Altri esempi di eventi possono essere cambiare il colore di un bottone, mostrare un contenuto solo
+                quando il mouse passa sopra, e molto altro. In pratica, possiamo manipolare la pagina come vogliamo.
+
+                Un esempio fantastico di tutto questo è il tuo cellulare. Se guardi il menu del tuo smartphone, ogni
+                azione che fai — come cliccare su un’icona e aprire un’app — segue una logica di programmazione molto
+                simile a quella di JavaScript.
+
+                È incredibile quante cose si possono creare con questa tecnologia.</p>
+            <p>
+                Qui sotto ho lasciato, come BONUS, una "TO-DO-LIST", così puoi vedere in modo semplice una delle cose
+                che possiamo creare con JavaScript!
+            </p>
+
+        </div>
+        <section class="lista-da-fare">
+            <h1>TO-DO-LIST</h1>
+            <div class="div-lista">
+                <input type="text" id="input" placeholder="Scrivi qui" class="input-lista">
+                <button id="button" class="button-lista">Aggiungere</button>
+            </div>
+
+            <ul id="lista">
+
+            </ul>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>© 2026 My DEV Journey — creato con anima e codice</p>
+        <p>Contatti: <a href="buratokenedy@gmail.com">buratokenedy@gmail.com</a></p>
+        <p>© 2026 Kenedy Burato</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="/assets/js/script.js"></script>
+</body>
+
+</html>
